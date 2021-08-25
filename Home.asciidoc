@@ -1,7 +1,7 @@
-1.自定义的色盘控件  
-CCColorPicker是色盘控件的类  
-CCRingTrack、CCCircleTrack继承于CCTrackProtocol；不同的色盘使用不同的UI和数据处理的算法  
-CCGradientRingLayer 专注于界面的表示  
+1.自定义的色盘控件   ###
+CCColorPicker是色盘控件的类   ###
+CCRingTrack、CCCircleTrack继承于CCTrackProtocol；不同的色盘使用不同的UI和数据处理的算法   ###
+CCGradientRingLayer 专注于界面的表示   ###
 
 pods依赖管理：
 
